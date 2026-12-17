@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qaxarov Nurbolot | Full-Stack Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Ikonkalar uchun Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <!-- Kursor ortidan yuruvchi nur effekti -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigatsiya paneli -->
+    <header class="header">
+        <a href="#home" class="logo">Kakharov<span>.dev</span></a>
+        <div class="bx bx-menu" id="menu-icon"></div>
+        <nav class="navbar">
+            <a href="#home" class="active">Asosiy</a>
+            <a href="#about">Men haqimda</a>
+            <a href="#skills">Ko'nikmalar</a>
+            <a href="#projects">Loyihalar</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+    </header>
+
+    <!-- Asosiy (Hero) bo'lim -->
+    <section class="home" id="home">
+        <div class="home-content reveal">
+            <h3>Assalomu alaykum, men</h3>
+            <h1>Qaxarov Nurbolot</h1>
+            <h3>Men <span class="typing-text"></span></h3>
+            <p>
+                Zamonaviy, tezkor va foydalanuvchi uchun qulay veb-tizimlar hamda full-stack 
+                ilovalarni ishlab chiqishga ixtisoslashgan dasturchiman. Har bir loyihada 
+                toza kod va mukammal interfeys uyg'unligini yarataman.
+            </p>
+            <div class="social-media">
+                <a href="#" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="#" aria-label="Telegram"><i class='bx bxl-telegram'></i></a>
+                <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+            </div>
+            <div class="btn-group">
+                <a href="#projects" class="btn primary-btn">Loyihalarni ko'rish</a>
+                <a href="#contact" class="btn secondary-btn">Bog'lanish</a>
+            </div>
+        </div>
+
+        <div class="home-visual reveal">
+            <div class="code-card">
+                <div class="card-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="file-name">developer.js</span>
+                </div>
+                <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+  <span class="property">name</span>: <span class="string">'Qaxarov Nurbolot'</span>,
+  <span class="property">role</span>: <span class="string">'Full-Stack Developer'</span>,
+  <span class="property">stack</span>: [<span class="string">'React'</span>, <span class="string">'JS'</span>, <span class="string">'PHP'</span>, <span class="string">'SQL'</span>],
+  <span class="property">focus</span>: <span class="string">'UI/UX &amp; Web Systems'</span>,
+  <span class="method">build</span>: () =&gt; <span class="string">'Sifatli va tezkor tizimlar'</span>
+};</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Men haqimda bo'limi -->
+    <section class="about" id="about">
+        <h2 class="heading reveal">Men <span>Haqimda</span></h2>
+        <div class="about-container reveal">
+            <div class="about-box">
+                <i class='bx bx-code-alt'></i>
+                <h3>Full-Stack Ishlanma</h3>
+                <p>Frontend interfeyslardan tortib ma'lumotlar bazasi arxitekturasi va admin panellargacha to'liq tizimlarni noldan yarataman.</p>
+            </div>
+            <div class="about-box">
+                <i class='bx bx-palette'></i>
+                <h3>UI/UX va Interfeys Dizayni</h3>
+                <p>Inson va kompyuter interfeysi tamoyillari, ranglar nazariyasi va tipografiya asosida tushunarli dizaynlar ishlab chiqaman.</p>
+            </div>
+            <div class="about-box">
+                <i class='bx bx-data'></i>
+                <h3>Ma'lumotlar Bazasi</h3>
+                <p>SQL va phpMyAdmin yordamida xavfsiz, tezkor va kengaytiriladigan ma'lumotlar omborlarini loyihalashtiraman.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ko'nikmalar bo'limi -->
+    <section class="skills" id="skills">
+        <h2 class="heading reveal">Texnik <span>Ko'nikmalar</span></h2>
+        <div class="skills-grid reveal">
+            <div class="skill-card">
+                <i class='bx bxl-html5' style="color: #e34c26;"></i>
+                <span>HTML5</span>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxl-css3' style="color: #264de4;"></i>
+                <span>CSS3</span>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxl-javascript' style="color: #f0db4f;"></i>
+                <span>JavaScript</span>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxl-react' style="color: #61dbfb;"></i>
+                <span>React</span>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxl-php' style="color: #8993be;"></i>
+                <span>PHP</span>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxs-data' style="color: #00758f;"></i>
+                <span>MySQL</span>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxl-figma' style="color: #f24e1e;"></i>
+                <span>Figma</span>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxl-git' style="color: #f1502f;"></i>
+                <span>Git / GitHub</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loyihalar bo'limi -->
+    <section class="projects" id="projects">
+        <h2 class="heading reveal">Tanlangan <span>Loyihalar</span></h2>
+        <div class="projects-container">
+            <!-- Loyiha 1 -->
+            <div class="project-card reveal">
+                <div class="project-badge">Full-Stack / Web App</div>
+                <h3>AutoPark Pro</h3>
+                <p>
+                    Avtoturargohlarni avtomatlashtirish tizimi. Haydovchilar, tadbirkorlar va 
+                    administratorlar uchun alohida rollar, band qilish va QR-kod generatsiyasi mavjud.
+                </p>
+                <div class="tech-tags">
+                    <span>HTML/CSS</span>
+                    <span>JavaScript</span>
+                    <span>Role Auth</span>
+                    <span>QR System</span>
+                </div>
+                <div class="project-links">
+                    <a href="#"><i class='bx bx-link-external'></i> Batafsil</a>
+                    <a href="#"><i class='bx bxl-github'></i> Kod</a>
+                </div>
+            </div>
+
+            <!-- Loyiha 2 -->
+            <div class="project-card reveal">
+                <div class="project-badge">Frontend / Admin Panel</div>
+                <h3>Mazali Dunyo</h3>
+                <p>
+                    30 dan ortiq o'zbek va jahon taomlari retseptlarini o'z ichiga olgan ko'p sahifali 
+                    veb-platforma. Qidiruv filtrlari va retseptlarni boshqarish admin paneli bilan jihozlangan.
+                </p>
+                <div class="tech-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Admin CRUD</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://lovely-phoenix-7fea81.netlify.app" target="_blank"><i class='bx bx-link-external'></i> Jonli sayt</a>
+                    <a href="#"><i class='bx bxl-github'></i> Kod</a>
+                </div>
+            </div>
+
+            <!-- Loyiha 3 -->
+            <div class="project-card reveal">
+                <div class="project-badge">Database / PHP</div>
+                <h3>Shaharlararo Transport Tizimi</h3>
+                <p>
+                    Shaharlararo qatnovlar jadvalini kuzatish va onlayn chipta xarid qilish imkonini 
+                    beruvchi ma'lumotlar bazasiga asoslangan veb-ilova.
+                </p>
+                <div class="tech-tags">
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                    <span>JavaScript</span>
+                    <span>phpMyAdmin</span>
+                </div>
+                <div class="project-links">
+                    <a href="#"><i class='bx bx-link-external'></i> Batafsil</a>
+                    <a href="#"><i class='bx bxl-github'></i> Kod</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aloqa bo'limi -->
+    <section class="contact" id="contact">
+        <h2 class="heading reveal">Men bilan <span>Bog'lanish</span></h2>
+        <form class="contact-form reveal" id="contactForm">
+            <div class="input-box">
+                <input type="text" placeholder="Ismingiz" required>
+                <input type="email" placeholder="Elektron pochtangiz" required>
+            </div>
+            <div class="input-box">
+                <input type="text" placeholder="Telefon raqamingiz">
+                <input type="text" placeholder="Xabar mavzusi" required>
+            </div>
+            <textarea cols="30" rows="7" placeholder="Xabaringizni yozing..." required></textarea>
+            <button type="submit" class="btn primary-btn">Xabar yuborish <i class='bx bx-send'></i></button>
+            <p class="form-status" id="formStatus"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Qaxarov Nurbolot. Barcha huquqlar himoyalangan.</p>
+        <a href="#home" class="scroll-top"><i class='bx bx-up-arrow-alt'></i></a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
